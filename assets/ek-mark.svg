@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Erik Kringlie ek underscore monogram">
+  <rect x="2" y="2" width="124" height="124" rx="22" fill="#09151d" stroke="#36514f" stroke-width="2"/>
+  <g fill="none" stroke="#edf3f3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 64h25c0-21-28-20-28 0s16 22 27 13"/>
+    <path d="M60 35v46m20-32L61 65l20 16"/>
+  </g>
+  <path d="M94 84h17" stroke="#6ce1bf" stroke-width="6" stroke-linecap="round"/>
+</svg>
